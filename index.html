@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mum ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+    text-align:center;
+    color:#333;
+    overflow-x:hidden;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    position:relative;
+    z-index:2;
+}
+
+.card{
+    background:white;
+    border-radius:25px;
+    padding:30px;
+    margin:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff4f81;
+    font-size:50px;
+}
+
+h2{
+    color:#ff4f81;
+}
+
+.heartText{
+    font-size:40px;
+}
+
+ul{
+    text-align:left;
+    line-height:2;
+}
+
+.footer{
+    margin-top:30px;
+    font-size:18px;
+}
+
+/* PHOTO GALLERY */
+.gallery img{
+    width:220px;
+    height:280px;
+    object-fit:cover;
+    border-radius:20px;
+    margin:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+/* FLOATING HEARTS */
+.heart{
+    position:fixed;
+    bottom:-50px;
+    animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-100vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background music -->
+<audio id="bgMusic" loop>
+    <source src="ikoliks_aj-happy-birthday-467864 (1).mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="playMusic()" 
+style="
+padding:15px 25px;
+border:none;
+border-radius:30px;
+font-size:24px;
+cursor:pointer;
+background:#ff4f81;
+color:white;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+">
+🎵 Press for love 💖
+</button>
+
+<script>
+function playMusic(){
+    document.getElementById("bgMusic").play();
+}
+</script>
+
+<div class="container">
+
+<div class="card">
+<h1>🎂 Happy Birthday Mum 🎂</h1>
+
+<p class="heartText">💖💖💖</p>
+
+<p>
+Today is all about celebrating someone very special —
+the strongest, kindest and most loving person in my life.
+</p>
+
+</div>
+
+<div class="card">
+<h2>Our Memories 📸</h2>
+
+<div class="gallery">
+<img src="IMG20240804160157.jpg" alt="">
+<img src="IMG-20241210-WA0035.jpg" alt="">
+<img src="WhatsApp Image 2026-05-25 at 02.59.34.jpeg" alt="">
+</div>
+
+<p>Beautiful moments with my favourite person 💕</p>
+
+</div>
+
+<div class="card">
+
+<h2>Reasons Why I Love You 💕</h2>
+
+<ul>
+<li>You always care for me</li>
+<li>You support me no matter what</li>
+<li>You make difficult days easier</li>
+<li>You always want the best for me</li>
+<li>You love me even when I'm being difficult 😭</li>
+<li>You are my safe place</li>
+<li>You make our family stronger</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Message For You 🥹</h2>
+
+<p>
+Happy bday mum 💕 thank u for everything u do for me.
+I don't always say it enough but I appreciate every
+single thing — the love, care, support and sacrifices.
+I feel lucky to have u in my life and I hope today
+brings u happiness because u deserve it so much.
+Love u endlessly ❤️
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>My Wishes For You ✨</h2>
+
+<p>
+🌸 Happiness<br>
+🌸 Good health<br>
+🌸 Peace<br>
+🌸 Love<br>
+🌸 More beautiful memories<br>
+🌸 Endless smiles
+</p>
+
+</div>
+
+<div class="footer">
+Made with love by your child ❤️
+</div>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=
+(Math.random()*20+20)+"px";
+
+heart.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
